@@ -1,0 +1,90 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1000&q=80",
+          "description": "A harbor city known for coastal walks, the Opera House, ferry rides, and easy access to beaches.",
+          "keywords": ["country", "australia", "city", "coast", "harbor", "beach"]
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "https://images.unsplash.com/photo-1514395462725-fb4566210144?auto=format&fit=crop&w=1000&q=80",
+          "description": "A creative city with laneway cafes, galleries, live music, gardens, and a strong food scene.",
+          "keywords": ["country", "australia", "city", "culture", "food", "art"]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "imageUrl": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1000&q=80",
+          "description": "A vivid destination for beaches, mountain viewpoints, samba culture, and unforgettable coastal scenery.",
+          "keywords": ["country", "brazil", "city", "beach", "mountain", "culture"]
+        },
+        {
+          "name": "Salvador, Brazil",
+          "imageUrl": "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?auto=format&fit=crop&w=1000&q=80",
+          "description": "A colorful historic city with Afro-Brazilian culture, music, colonial architecture, and nearby beaches.",
+          "keywords": ["country", "brazil", "city", "history", "culture", "beach"]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=80",
+          "description": "A graceful city of temples, tea houses, gardens, shrines, and preserved historic districts.",
+          "keywords": ["country", "japan", "city", "temple", "culture", "history"]
+        },
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1000&q=80",
+          "description": "A fast-moving capital where neon neighborhoods, museums, shopping, dining, and quiet gardens sit side by side.",
+          "keywords": ["country", "japan", "city", "food", "shopping", "culture"]
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 4,
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "https://images.unsplash.com/photo-1513326738677-b964603b136d?auto=format&fit=crop&w=1000&q=80",
+      "description": "A monumental temple complex best explored at sunrise, with intricate stone carvings and ancient Khmer history.",
+      "keywords": ["temple", "history", "culture", "architecture", "cambodia"]
+    },
+    {
+      "id": 5,
+      "name": "Fushimi Inari Shrine, Japan",
+      "imageUrl": "https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1000&q=80",
+      "description": "A famous Kyoto shrine with thousands of vermilion gates winding through a forested mountain path.",
+      "keywords": ["temple", "shrine", "japan", "kyoto", "culture", "walking"]
+    }
+  ],
+  "beaches": [
+    {
+      "id": 6,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80",
+      "description": "A lagoon paradise with clear water, coral reefs, calm beaches, and overwater stays.",
+      "keywords": ["beach", "island", "lagoon", "relax", "romantic"]
+    },
+    {
+      "id": 7,
+      "name": "Maui, Hawaii",
+      "imageUrl": "https://images.unsplash.com/photo-1505852679233-d9fd70aff56d?auto=format&fit=crop&w=1000&q=80",
+      "description": "A flexible beach escape with volcanic landscapes, snorkeling, scenic drives, and sunset coastlines.",
+      "keywords": ["beach", "hawaii", "island", "nature", "snorkeling"]
+    }
+  ]
+}

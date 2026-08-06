@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roamwise Travel Recommendations</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Roamwise home">
+        <span class="brand-mark">R</span>
+        <span>Roamwise</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Personal travel discovery</p>
+        <h1 id="hero-title">Find your next unforgettable place</h1>
+        <p class="hero-copy">
+          Search beaches, temples, cities, countries, or cultural escapes and get hand-picked recommendations with real destination context.
+        </p>
+
+        <form class="search-panel" id="searchForm">
+          <label for="searchInput">Search destinations</label>
+          <div class="search-row">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Try beach, temple, Japan, city..."
+              autocomplete="off"
+            >
+            <button class="primary-button" type="submit">Search</button>
+            <button class="secondary-button" type="button" id="resetButton">Reset</button>
+          </div>
+          <p class="search-hint">Popular keywords: beach, temple, city, country, Australia, Brazil, Japan</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="results-section" aria-labelledby="results-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Recommendations</p>
+          <h2 id="results-title">Places matched to your search</h2>
+        </div>
+        <div class="results-status" id="resultsStatus" role="status">
+          Enter a keyword above to explore tailored travel ideas.
+        </div>
+        <div class="results-grid" id="resultsGrid"></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="section-inner about-layout">
+        <div>
+          <p class="eyebrow">About Us</p>
+          <h2 id="about-title">Travel recommendations made practical</h2>
+          <p>
+            Roamwise helps travelers move from vague inspiration to confident shortlists. The platform organizes destination data, recognizes search keywords, and displays clear recommendation cards so users can compare places quickly.
+          </p>
+          <p>
+            This project demonstrates semantic HTML, responsive CSS, JavaScript events, DOM updates, Fetch API data loading, and user-friendly search workflows.
+          </p>
+        </div>
+
+        <div class="team-panel" aria-label="Team members">
+          <article>
+            <span>SH</span>
+            <div>
+              <h3>Seif Hassan</h3>
+              <p>Front-End Developer</p>
+            </div>
+          </article>
+          <article>
+            <span>MA</span>
+            <div>
+              <h3>Maya Adams</h3>
+              <p>Travel Research Lead</p>
+            </div>
+          </article>
+          <article>
+            <span>LK</span>
+            <div>
+              <h3>Liam Khan</h3>
+              <p>Experience Designer</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-inner contact-layout">
+        <div>
+          <p class="eyebrow">Contact Us</p>
+          <h2 id="contact-title">Plan smarter with a human touch</h2>
+          <p>
+            Have a destination in mind or want help shaping your itinerary? Send us a note and our team will follow up.
+          </p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="primary-button" type="submit">Submit</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Roamwise. Built for interactive travel discovery.</p>
+  </footer>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
